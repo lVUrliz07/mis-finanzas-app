@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#f9f1df"
+    android:clipChildren="true"
+    android:clipToPadding="true">
+
+    <ImageView
+        android:id="@+id/ola1"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_gravity="top"
+        android:scaleType="fitXY"
+        android:src="@drawable/ola1" />
+
+    <ImageView
+        android:id="@+id/ola2"
+        android:layout_width="match_parent"
+        android:layout_height="240dp"
+        android:layout_gravity="top"
+        android:scaleType="fitXY"
+        android:src="@drawable/ola2" />
+
+    <ImageView
+        android:id="@+id/ola3"
+        android:layout_width="match_parent"
+        android:layout_height="190dp"
+        android:layout_gravity="top"
+        android:scaleType="fitXY"
+        android:src="@drawable/ola3" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginTop="60dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mis Finanzas"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#1a2a3a"
+            android:fontFamily="sans-serif-black" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tu dinero, bajo control"
+            android:textSize="13sp"
+            android:textColor="#7a8a9a"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="28dp" />
+
+        <ProgressBar
+            android:id="@+id/barraProgreso"
+            style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+            android:layout_width="160dp"
+            android:layout_height="6dp"
+            android:max="100"
+            android:progress="0"
+            android:progressTint="#0077be"
+            android:progressBackgroundTint="#dde8f0"
+            android:layout_marginBottom="22dp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/capsula"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp">
+
+            <View
+                android:id="@+id/puntoVerde"
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:background="@drawable/circulo_verde"
+                android:layout_marginEnd="8dp" />
+
+            <TextView
+                android:id="@+id/textoEstado"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Conectando..."
+                android:textSize="11sp"
+                android:textColor="#1a2a3a"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

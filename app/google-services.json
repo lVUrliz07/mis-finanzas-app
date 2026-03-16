@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "232567468178",
+    "project_id": "misfinanzas-7d15f",
+    "storage_bucket": "misfinanzas-7d15f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:232567468178:android:ef20678b1afdb914c6f64b",
+        "android_client_info": {
+          "package_name": "com.senati.misfinanzas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8meF1dpW3mKhA76seb_LNq_xdsmB4ZnQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
